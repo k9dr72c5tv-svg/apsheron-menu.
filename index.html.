@@ -3,79 +3,123 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Апшерон | Азербайджанская кухня</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Апшерон — Азербайджанская кухня</title>
 <style>
-*{box-sizing:border-box}
-body{margin:0;background:#17140f;color:#f5e8ce;font-family:Georgia,serif}
-header{text-align:center;padding:45px 15px;background:#282016;border-bottom:2px solid #c9a15b}
-header h1{font-size:42px;color:#e5bd75;letter-spacing:5px;margin:0}
-header p{font-size:17px;letter-spacing:2px}
-main{max-width:750px;margin:auto;padding:20px}
-h2{text-align:center;color:#e5bd75;margin-top:35px}
-.intro{text-align:center;line-height:1.7;color:#e3d6c1}
-.category{margin:25px 0}
-.category h3{color:#e5bd75;font-size:23px;border-bottom:1px solid #94703b;padding-bottom:10px}
-.dish{background:#292218;padding:15px;margin:12px 0;border-radius:10px;font-size:18px}
-footer{text-align:center;padding:30px;color:#bba987;border-top:1px solid #94703b}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #171411;
+  color: #f5ead5;
+  font-family: Georgia, serif;
+}
+header {
+  text-align: center;
+  padding: 45px 15px 30px;
+  background: #211b15;
+  border-bottom: 2px solid #b58b45;
+}
+h1 {
+  color: #d9b36b;
+  font-size: 38px;
+  letter-spacing: 5px;
+  margin: 0 0 12px;
+}
+header p {
+  color: #eee0c6;
+  letter-spacing: 2px;
+  font-size: 14px;
+}
+main {
+  max-width: 700px;
+  margin: auto;
+  padding: 15px;
+}
+section {
+  padding: 18px 12px;
+  border-bottom: 1px solid #67502f;
+}
+h2 {
+  color: #d9b36b;
+  font-size: 23px;
+  letter-spacing: 2px;
+  text-align: center;
+}
+.dish {
+  font-size: 18px;
+  padding: 9px 5px;
+  border-bottom: 1px dotted #55432e;
+}
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #d9b36b;
+}
 </style>
 </head>
 <body>
-<header>
-<h1>АПШЕРОН</h1>
-<p>АЗЕРБАЙДЖАНСКАЯ КУХНЯ</p>
-</header>
-<main>
-<h2>НАШЕ МЕНЮ</h2>
-<p class="intro">Добро пожаловать в ресторан «Апшерон»!<br>Вкус традиций и настоящее восточное гостеприимство.</p>
 
-<section class="category">
-<h3>🥗 САЛАТЫ</h3>
+<header>
+  <h1>АПШЕРОН</h1>
+  <p>АЗЕРБАЙДЖАНСКАЯ КУХНЯ</p>
+</header>
+
+<main>
+
+<section>
+<h2>САЛАТЫ</h2>
 <div class="dish">Овощной салат</div>
 <div class="dish">Греческий салат</div>
-<div class="dish">Цезарь</div>
-<div class="dish">Салат из баклажанов</div>
+<div class="dish">Салат Чобан</div>
+<div class="dish">Салат с курицей</div>
 </section>
 
-<section class="category">
-<h3>🍲 ПЕРВЫЕ БЛЮДА</h3>
-<div class="dish">Борщ</div>
-<div class="dish">Дюшбара</div>
+<section>
+<h2>ПЕРВЫЕ БЛЮДА</h2>
 <div class="dish">Пити</div>
-<div class="dish">Кюфта-бозбаш</div>
+<div class="dish">Довга</div>
+<div class="dish">Бозбаш</div>
+<div class="dish">Дюшбара</div>
 </section>
 
-<section class="category">
-<h3>🍖 ГОРЯЧИЕ БЛЮДА</h3>
+<section>
+<h2>ГОРЯЧИЕ БЛЮДА</h2>
+<div class="dish">Шах-плов</div>
 <div class="dish">Долма</div>
 <div class="dish">Садж</div>
-<div class="dish">Плов по-азербайджански</div>
-<div class="dish">Люля-кебаб</div>
+<div class="dish">Азербайджанский плов</div>
 </section>
 
-<section class="category">
-<h3>🔥 ШАШЛЫКИ</h3>
+<section>
+<h2>ШАШЛЫКИ</h2>
 <div class="dish">Шашлык из баранины</div>
-<div class="dish">Шашлык из говядины</div>
+<div class="dish">Шашлык из телятины</div>
+<div class="dish">Люля-кебаб</div>
 <div class="dish">Куриный шашлык</div>
 <div class="dish">Овощи на мангале</div>
 </section>
 
-<section class="category">
-<h3>🥤 НАПИТКИ</h3>
+<section>
+<h2>НАПИТКИ</h2>
 <div class="dish">Чай</div>
-<div class="dish">Айран</div>
+<div class="dish">Кофе</div>
+<div class="dish">Соки</div>
 <div class="dish">Лимонад</div>
-<div class="dish">Компот</div>
+<div class="dish">Вода</div>
 </section>
 
-<section class="category">
-<h3>🍰 ДЕСЕРТЫ</h3>
+<section>
+<h2>ДЕСЕРТЫ</h2>
 <div class="dish">Пахлава</div>
 <div class="dish">Шекербура</div>
-<div class="dish">Медовик</div>
+<div class="dish">Варенье</div>
 </section>
+
 </main>
-<footer>Ресторан «Апшерон» · Азербайджанская кухня</footer>
+
+<footer>
+АПШЕРОН · ДОБРО ПОЖАЛОВАТЬ!
+</footer>
+
 </body>
 </html>
