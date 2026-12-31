@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17130e">
+  <title>Апшерон — Азербайджанская кухня</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Georgia, serif;
+      background: #17130e;
+      color: #f5e8ce;
+      text-align: center;
+    }
+
+    header {
+      padding: 65px 20px 55px;
+      background: linear-gradient(145deg, #302417, #17130e);
+      border-bottom: 2px solid #c49a52;
+    }
+
+    h1 {
+      font-size: 46px;
+      color: #e6bd72;
+      margin: 0 0 15px;
+      letter-spacing: 3px;
+    }
+
+    .subtitle {
+      font-size: 19px;
+      letter-spacing: 2px;
+      color: #f5e8ce;
+    }
+
+    .line {
+      width: 100px;
+      height: 2px;
+      background: #c49a52;
+      margin: 25px auto;
+    }
+
+    main {
+      max-width: 700px;
+      margin: auto;
+      padding: 35px 20px;
+    }
+
+    h2 {
+      color: #e6bd72;
+      font-size: 27px;
+    }
+
+    .welcome {
+      font-size: 17px;
+      line-height: 1.8;
+      color: #e4d6bd;
+    }
+
+    .category {
+      padding: 20px;
+      margin: 18px 0;
+      border: 1px solid #8e6a36;
+      border-radius: 12px;
+      background: #241d14;
+      font-size: 21px;
+      color: #e6bd72;
+    }
+
+    footer {
+      padding: 25px;
+      color: #bca987;
+      border-top: 1px solid #8e6a36;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>АПШЕРОН</h1>
+    <div class="line"></div>
+    <div class="subtitle">АЗЕРБАЙДЖАНСКАЯ КУХНЯ</div>
+  </header>
+
+  <main>
+    <h2>Добро пожаловать!</h2>
+
+    <p class="welcome">
+      Рады приветствовать вас в кафе «Апшерон».
+      Откройте для себя вкус и гостеприимство
+      азербайджанской кухни.
+    </p>
+
+    <div class="line"></div>
+
+    <h2>НАШЕ МЕНЮ</h2>
+
+    <div class="category">Салаты</div>
+    <div class="category">Первые блюда</div>
+    <div class="category">Горячие блюда</div>
+    <div class="category">Шашлыки</div>
+    <div class="category">Гарниры</div>
+    <div class="category">Напитки</div>
+    <div class="category">Десерты</div>
+  </main>
+
+  <footer>
+    Кафе «Апшерон» · Азербайджанская кухня
+  </footer>
+
+</body>
+</html>
