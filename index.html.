@@ -1,0 +1,288 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Café-bar Apsheron — Меню</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ margin:0;
+ background:#f5f2e9;
+ color:#292b24;
+ font-family:Arial,sans-serif;
+}
+header{
+ background:#183d2d;
+ color:#fff;
+ text-align:center;
+ padding:35px 15px 28px;
+ border-bottom:5px solid #c8a45b;
+}
+header h1{
+ margin:0;
+ font-family:Georgia,serif;
+ font-size:34px;
+ letter-spacing:3px;
+}
+header p{margin:10px 0 0;color:#e5d5ad}
+nav{
+ position:sticky;
+ top:0;
+ z-index:10;
+ background:#244c38;
+ padding:10px;
+ display:flex;
+ gap:8px;
+ overflow-x:auto;
+ white-space:nowrap;
+}
+nav a{
+ color:#fff;
+ text-decoration:none;
+ border:1px solid #78917c;
+ border-radius:20px;
+ padding:9px 13px;
+ font-size:13px;
+}
+main{max-width:850px;margin:auto;padding:15px}
+section{
+ background:#fff;
+ margin:18px 0;
+ padding:18px;
+ border-radius:12px;
+ box-shadow:0 3px 12px #0000000d;
+ scroll-margin-top:65px;
+}
+h2{
+ color:#214b36;
+ font-family:Georgia,serif;
+ font-size:24px;
+ margin:0 0 15px;
+ padding-bottom:10px;
+ border-bottom:2px solid #d5bd85;
+}
+.item{
+ padding:12px 0;
+ border-bottom:1px solid #eee9df;
+}
+.item:last-child{border-bottom:0}
+.line{
+ display:flex;
+ justify-content:space-between;
+ align-items:baseline;
+ gap:12px;
+}
+.name{font-weight:bold;font-size:16px}
+.price{
+ color:#9a6b22;
+ font-weight:bold;
+ white-space:nowrap;
+ font-size:16px;
+}
+.weight{font-size:13px;color:#777;margin-top:4px}
+.desc{font-size:13px;color:#777;margin-top:5px;line-height:1.45}
+footer{
+ text-align:center;
+ background:#183d2d;
+ color:#e8d7ad;
+ padding:25px 12px;
+ margin-top:25px;
+}
+@media(max-width:480px){
+ header h1{font-size:29px}
+ main{padding:9px}
+ section{padding:14px}
+ .name,.price{font-size:14px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>APSHERON</h1>
+<p>Café-bar «Apsheron» · Меню</p>
+</header>
+
+<nav>
+<a href="#salaty">Салаты</a>
+<a href="#pizza">Хачапури / Пицца</a>
+<a href="#sandwich">Бутерброды</a>
+<a href="#hot">Горячие закуски</a>
+<a href="#cold">Холодные закуски</a>
+<a href="#second">Вторые блюда</a>
+<a href="#first">Первые блюда</a>
+<a href="#garnish">Гарниры</a>
+<a href="#meat">Мясо на мангале</a>
+<a href="#fish">Рыба на мангале</a>
+<a href="#vegetables">Овощи на мангале</a>
+<a href="#sauce">Соусы</a>
+</nav>
+
+<main>
+
+<section id="salaty">
+<h2>Салаты</h2>
+
+<div class="item"><div class="line"><span class="name">Мужской каприз</span><span class="price">690 ₽</span></div><div class="weight">350 г</div><div class="desc">Свинина, говядина, куриное филе, грибы жареные, яйцо, сыр, майонез</div></div>
+<div class="item"><div class="line"><span class="name">Цезарь</span><span class="price">450 ₽</span></div><div class="weight">250 г</div><div class="desc">Копченая курица, сыр, пекинская капуста, сухарики, майонез</div></div>
+<div class="item"><div class="line"><span class="name">Цезарь с креветками</span><span class="price">660 ₽</span></div><div class="weight">300 г</div><div class="desc">Креветки, сыр, пекинская капуста, сухарики, майонез</div></div>
+<div class="item"><div class="line"><span class="name">Морской коктейль</span><span class="price">690 ₽</span></div><div class="weight">300 г</div><div class="desc">Кальмар отварной, креветки, крабовые палочки</div></div>
+<div class="item"><div class="line"><span class="name">Каприз</span><span class="price">510 ₽</span></div><div class="weight">260 г</div><div class="desc">Куриная грудка отварная, яйцо, кукуруза конс., сыр, майонез</div></div>
+<div class="item"><div class="line"><span class="name">Солнечный</span><span class="price">480 ₽</span></div><div class="weight">260 г</div><div class="desc">Курица отварная, яйцо, сыр, морковь по-корейски, майонез</div></div>
+<div class="item"><div class="line"><span class="name">Дамский</span><span class="price">540 ₽</span></div><div class="weight">350 г</div><div class="desc">Курица отварная, сыр, виноград, майонез</div></div>
+<div class="item"><div class="line"><span class="name">Морской</span><span class="price">590 ₽</span></div><div class="weight">200 г</div><div class="desc">Семга малосольная, сыр, огурец, гренки, французская горчица, оливковое масло, лимонный сок</div></div>
+<div class="item"><div class="line"><span class="name">Глаз кальмара</span><span class="price">490 ₽</span></div><div class="weight">250 г</div><div class="desc">Кальмар отварной, яйцо, сыр, огурцы, маслины, майонез</div></div>
+<div class="item"><div class="line"><span class="name">Испанский</span><span class="price">590 ₽</span></div><div class="weight">330 г</div><div class="desc">Телятина отварная, грибы жареные, помидоры, сладкий перец жареный, майонез</div></div>
+<div class="item"><div class="line"><span class="name">Грибная поляна</span><span class="price">550 ₽</span></div><div class="weight">300 г</div><div class="desc">Грибы маринованные, куриное филе, сыр, яйцо, лук зеленый, майонез</div></div>
+<div class="item"><div class="line"><span class="name">Нежный</span><span class="price">350 ₽</span></div><div class="weight">350 г</div><div class="desc">Ветчина, сыр, пекинская капуста, огурцы, зелень, майонез</div></div>
+<div class="item"><div class="line"><span class="name">Российский</span><span class="price">450 ₽</span></div><div class="weight">150 г</div><div class="desc">Телятина, маринованный лук, майонез</div></div>
+<div class="item"><div class="line"><span class="name">Огород</span><span class="price">350 ₽</span></div><div class="weight">450 г</div><div class="desc">Помидор, огурец, перец болгарский, зелень</div></div>
+<div class="item"><div class="line"><span class="name">Домашний</span><span class="price">250 ₽</span></div><div class="weight">200 г</div><div class="desc">Помидор, огурец, зеленый лук, зелень, растительное масло или майонез</div></div>
+<div class="item"><div class="line"><span class="name">Капуста</span><span class="price">160 ₽</span></div><div class="weight">200 г</div><div class="desc">Свежая капуста, зеленый лук, растительное масло или майонез</div></div>
+<div class="item"><div class="line"><span class="name">Весенний</span><span class="price">200 ₽</span></div><div class="weight">200 г</div><div class="desc">Капуста, огурец, зелень, растительное масло или майонез</div></div>
+<div class="item"><div class="line"><span class="name">Греческий</span><span class="price">450 ₽</span></div><div class="weight">290 г</div><div class="desc">Помидор, огурец, болгарский перец, брынза, маслины, оливковое масло</div></div>
+<div class="item"><div class="line"><span class="name">Крабовый</span><span class="price">360 ₽</span></div><div class="weight">200 г</div><div class="desc">Крабовые палочки, кукуруза, яйцо, огурец, зеленый лук, майонез</div></div>
+<div class="item"><div class="line"><span class="name">Мова</span><span class="price">550 ₽</span></div><div class="weight">200 г</div><div class="desc">Говяжий язык, огурец, лук, зелень, майонез</div></div>
+<div class="item"><div class="line"><span class="name">Печеночный</span><span class="price">500 ₽</span></div><div class="weight">250 г</div><div class="desc">Говяжья печень, яйцо, морковь, сыр, лук жареный, майонез</div></div>
+<div class="item"><div class="line"><span class="name">Оливье</span><span class="price">390 ₽</span></div><div class="weight">250 г</div><div class="desc">Колбаса, яйцо, картофель, соленые огурцы, зеленый горошек, зелень, майонез</div></div>
+<div class="item"><div class="line"><span class="name">Закусочный</span><span class="price">220 ₽</span></div><div class="weight">90 г</div><div class="desc">Сыр плавленый, яйцо, чеснок, майонез</div></div>
+<div class="item"><div class="line"><span class="name">Грибной</span><span class="price">400 ₽</span></div><div class="weight">200 г</div><div class="desc">Грибы жареные, куриное филе, яйцо, майонез</div></div>
+<div class="item"><div class="line"><span class="name">Сельдь под шубой</span><span class="price">300 ₽</span></div><div class="weight">250 г</div><div class="desc">Сельдь, картофель, яйцо, свекла, морковь, лук репчатый, майонез</div></div>
+</section>
+
+<section id="pizza">
+<h2>Хачапури / Пицца</h2>
+<div class="item"><div class="line"><span class="name">Хачапури</span><span class="price">360 ₽</span></div><div class="weight">300 г</div></div>
+<div class="item"><div class="line"><span class="name">Хачапури</span><span class="price">675 ₽</span></div><div class="weight">750 г</div></div>
+<div class="item"><div class="line"><span class="name">Пицца с колбасой</span><span class="price">550 ₽</span></div><div class="desc">Ветчина, охотничьи колбаски, сыр, перец болгарский, помидоры, маслины</div></div>
+<div class="item"><div class="line"><span class="name">Пицца с курицей</span><span class="price">550 ₽</span></div><div class="desc">Филе куриное, сыр, перец болгарский, помидоры, маслины</div></div>
+</section>
+
+<section id="sandwich">
+<h2>Бутерброды</h2>
+<div class="item"><div class="line"><span class="name">С ветчиной, сыром, маслом</span><span class="price">170 ₽</span></div><div class="weight">80 г</div></div>
+<div class="item"><div class="line"><span class="name">С ветчиной, маслом</span><span class="price">130 ₽</span></div><div class="weight">60 г</div></div>
+<div class="item"><div class="line"><span class="name">С сыром, маслом</span><span class="price">140 ₽</span></div><div class="weight">60 г</div></div>
+<div class="item"><div class="line"><span class="name">С зернистой икрой</span><span class="price">220 ₽</span></div></div>
+<div class="item"><div class="line"><span class="name">С семгой</span><span class="price">210 ₽</span></div></div>
+</section>
+
+<section id="hot">
+<h2>Горячие закуски</h2>
+<div class="item"><div class="line"><span class="name">Колбаски охотничьи (жареные)</span><span class="price">240 ₽</span></div><div class="weight">100 г</div></div>
+<div class="item"><div class="line"><span class="name">Жюльен с грибами и курицей</span><span class="price">310 ₽</span></div><div class="weight">200 г</div><div class="desc">Грибы жареные, куриное филе, лук репчатый, сыр, сметана</div></div>
+<div class="item"><div class="line"><span class="name">Жюльен с грибами</span><span class="price">290 ₽</span></div><div class="weight">200 г</div><div class="desc">Грибы жареные, лук репчатый, сыр, сметана</div></div>
+<div class="item"><div class="line"><span class="name">Жюльен с грибами и креветками</span><span class="price">720 ₽</span></div><div class="weight">200 г</div><div class="desc">Грибы жареные, креветки, лук репчатый, сыр, сметана</div></div>
+<div class="item"><div class="line"><span class="name">Яичница-глазунья</span><span class="price">120 ₽</span></div><div class="weight">100 г</div></div>
+<div class="item"><div class="line"><span class="name">Яичница-глазунья с сыром</span><span class="price">190 ₽</span></div><div class="weight">125 г</div></div>
+<div class="item"><div class="line"><span class="name">Сырные шарики</span><span class="price">280 ₽</span></div><div class="weight">10 шт.</div></div>
+</section>
+
+<section id="cold">
+<h2>Холодные закуски</h2>
+<div class="item"><div class="line"><span class="name">Оливки, маслины</span><span class="price">200 ₽</span></div><div class="weight">25 г / 25 г</div></div>
+<div class="item"><div class="line"><span class="name">Грибы маринованные с луком</span><span class="price">270 ₽</span></div><div class="weight">100 г</div></div>
+<div class="item"><div class="line"><span class="name">Селедка с луком и зеленым горошком</span><span class="price">270 ₽</span></div><div class="weight">150 г</div></div>
+<div class="item"><div class="line"><span class="name">Соленья</span><span class="price">55 ₽</span></div><div class="weight">100 г</div></div>
+<div class="item"><div class="line"><span class="name">Заливное из языка (под заказ)</span><span class="price">720 ₽</span></div><div class="weight">100 г</div></div>
+<div class="item"><div class="line"><span class="name">Нарезка колбасная</span><span class="price">250 ₽</span></div><div class="weight">50 г / 50 г</div><div class="desc">Ветчина, колбаса сухая</div></div>
+<div class="item"><div class="line"><span class="name">Нарезка сырная</span><span class="price">200 ₽</span></div><div class="weight">50 г / 50 г</div><div class="desc">Брынза домашняя, сыр российский</div></div>
+<div class="item"><div class="line"><span class="name">Нарезка — язык отварной</span><span class="price">420 ₽</span></div><div class="weight">100 г / 20 г / 2 г</div><div class="desc">Говяжий язык, майонез, чеснок</div></div>
+<div class="item"><div class="line"><span class="name">Сыр твердый</span><span class="price">250 ₽</span></div><div class="weight">100 г</div></div>
+<div class="item"><div class="line"><span class="name">Брынза домашняя</span><span class="price">100 ₽</span></div><div class="weight">100 г</div></div>
+<div class="item"><div class="line"><span class="name">Сало с чесноком</span><span class="price">130 ₽</span></div><div class="weight">55 г</div></div>
+</section>
+
+<section id="second">
+<h2>Вторые блюда</h2>
+<div class="item"><div class="line"><span class="name">Сац (свинина)</span><span class="price">1150 ₽</span></div><div class="weight">1 кг</div><div class="desc">Свинина, картофель, баклажан, помидор, грибы жареные, перец болгарский, зелень</div></div>
+<div class="item"><div class="line"><span class="name">Сац (свинина)</span><span class="price">2200 ₽</span></div><div class="weight">2 кг</div></div>
+<div class="item"><div class="line"><span class="name">Сац (телятина)</span><span class="price">1350 ₽</span></div><div class="weight">1 кг</div><div class="desc">Телятина, картофель, баклажан, помидор, грибы жареные, перец болгарский, зелень</div></div>
+<div class="item"><div class="line"><span class="name">Сац (телятина)</span><span class="price">2500 ₽</span></div><div class="weight">2 кг</div></div>
+<div class="item"><div class="line"><span class="name">Сац (курица)</span><span class="price">950 ₽</span></div><div class="weight">1 кг</div><div class="desc">Курица, картофель, баклажан, помидор, грибы жареные, перец болгарский, зелень</div></div>
+<div class="item"><div class="line"><span class="name">Сац (курица)</span><span class="price">1800 ₽</span></div><div class="weight">2 кг</div></div>
+<div class="item"><div class="line"><span class="name">Куриная отбивная</span><span class="price">310 ₽</span></div><div class="weight">130 г</div></div>
+<div class="item"><div class="line"><span class="name">Свиная отбивная</span><span class="price">320 ₽</span></div><div class="weight">130 г</div></div>
+<div class="item"><div class="line"><span class="name">Отбивная по-французски</span><span class="price">350 ₽</span></div><div class="weight">150 г</div><div class="desc">Свинина, сыр твердый, лук</div></div>
+<div class="item"><div class="line"><span class="name">Мясо по-купечески</span><span class="price">350 ₽</span></div><div class="weight">150 г</div><div class="desc">Свинина, помидоры, сыр, майонез</div></div>
+<div class="item"><div class="line"><span class="name">Мясо по-монастырски</span><span class="price">350 ₽</span></div><div class="weight">175 г</div><div class="desc">Свинина, помидоры, сыр, яйцо, яблоко</div></div>
+<div class="item"><div class="line"><span class="name">Рулет куриный</span><span class="price">390 ₽</span></div><div class="weight">270 г</div><div class="desc">Куриное филе, грибы жареные, панировка</div></div>
+<div class="item"><div class="line"><span class="name">Котлета домашняя</span><span class="price">350 ₽</span></div><div class="weight">150 г</div></div>
+<div class="item"><div class="line"><span class="name">Долма в виноградных листьях</span><span class="price">300 ₽</span></div></div>
+<div class="item"><div class="line"><span class="name">Цыгыртма</span><span class="price">1000 ₽</span></div><div class="weight">1 кг</div><div class="desc">Курица, помидоры, яйцо, лук, гранат</div></div>
+<div class="item"><div class="line"><span class="name">Цыгыртма</span><span class="price">1900 ₽</span></div><div class="weight">2 кг</div></div>
+<div class="item"><div class="line"><span class="name">Плов</span><span class="price">310 ₽</span></div><div class="weight">300 г</div></div>
+</section>
+
+<section id="first">
+<h2>Первые блюда</h2>
+<div class="item"><div class="line"><span class="name">Пити</span><span class="price">450 ₽</span></div><div class="weight">350 г</div></div>
+<div class="item"><div class="line"><span class="name">Куриный бульон</span><span class="price">250 ₽</span></div><div class="weight">250 г</div></div>
+<div class="item"><div class="line"><span class="name">Солянка мясная</span><span class="price">390 ₽</span></div><div class="weight">350 г</div></div>
+<div class="item"><div class="line"><span class="name">Окрошка мясная домашняя</span><span class="price">350 ₽</span></div><div class="weight">350 г</div></div>
+<div class="item"><div class="line"><span class="name">Окрошка с колбасой домашняя</span><span class="price">300 ₽</span></div><div class="weight">350 г</div></div>
+<div class="item"><div class="line"><span class="name">Айран</span><span class="price">200 ₽</span></div><div class="weight">1 литр</div><div class="desc">Кефир, огурец, зелень</div></div>
+</section>
+
+<section id="garnish">
+<h2>Гарниры</h2>
+<div class="item"><div class="line"><span class="name">Картофель жареный с грибами</span><span class="price">225 ₽</span></div><div class="weight">220 г</div></div>
+<div class="item"><div class="line"><span class="name">Картофель фри</span><span class="price">180 ₽</span></div><div class="weight">110 г</div></div>
+<div class="item"><div class="line"><span class="name">Картофельное пюре</span><span class="price">180 ₽</span></div><div class="weight">150 г</div></div>
+<div class="item"><div class="line"><span class="name">Картофель по-селянски</span><span class="price">200 ₽</span></div><div class="weight">200 г</div></div>
+<div class="item"><div class="line"><span class="name">Картофель</span><span class="price">35 ₽</span></div><div class="weight">1 шт.</div><div class="desc">Запеченный на мангале</div></div>
+<div class="item"><div class="line"><span class="name">Картофель отварной</span><span class="price">180 ₽</span></div><div class="weight">200 г</div><div class="desc">Зелень, сливочное масло</div></div>
+<div class="item"><div class="line"><span class="name">Драники картофельные со сметаной</span><span class="price">250 ₽</span></div><div class="weight">320 г / 50 г</div></div>
+<div class="item"><div class="line"><span class="name">Хлеб городской</span><span class="price">9 ₽</span></div><div class="weight">1 ломтик</div></div>
+<div class="item"><div class="line"><span class="name">Лаваш</span><span class="price">28 ₽</span></div><div class="weight">1 шт.</div></div>
+</section>
+
+<section id="meat">
+<h2>Мясо на мангале — цена сырого продукта</h2>
+<div class="item"><div class="line"><span class="name">Шашлык из свинины</span><span class="price">165 ₽</span></div><div class="weight">100 г</div></div>
+<div class="item"><div class="line"><span class="name">Шашлык из свиных рёбер</span><span class="price">130 ₽</span></div><div class="weight">100 г</div></div>
+<div class="item"><div class="line"><span class="name">Шашлык из баранины</span><span class="price">165 ₽</span></div><div class="weight">100 г</div></div>
+<div class="item"><div class="line"><span class="name">Шашлык из курицы</span><span class="price">110 ₽</span></div><div class="weight">100 г</div></div>
+<div class="item"><div class="line"><span class="name">Шашлык из телятины (под заказ)</span><span class="price">190 ₽</span></div><div class="weight">100 г</div></div>
+<div class="item"><div class="line"><span class="name">Люля-кебаб из телятины</span><span class="price">190 ₽</span></div><div class="weight">100 г</div></div>
+<div class="item"><div class="line"><span class="name">Люля-кебаб из свинины</span><span class="price">165 ₽</span></div><div class="weight">100 г</div></div>
+<div class="item"><div class="line"><span class="name">Люля-кебаб из курицы</span><span class="price">110 ₽</span></div><div class="weight">100 г</div></div>
+</section>
+
+<section id="fish">
+<h2>Рыба на мангале</h2>
+<div class="item"><div class="line"><span class="name">Шашлык из сазана/толстолобика</span><span class="price">160 ₽</span></div><div class="weight">100 г</div></div>
+<div class="item"><div class="line"><span class="name">Шашлык из сома</span><span class="price">180 ₽</span></div><div class="weight">100 г</div></div>
+<div class="item"><div class="line"><span class="name">Шашлык из семги</span><span class="price">395 ₽</span></div><div class="weight">100 г</div></div>
+<div class="item"><div class="line"><span class="name">Шашлык из скумбрии</span><span class="price">140 ₽</span></div><div class="weight">100 г</div></div>
+</section>
+
+<section id="vegetables">
+<h2>Овощи на мангале</h2>
+<div class="item"><div class="line"><span class="name">Шашлык из помидора</span><span class="price">42 ₽</span></div><div class="weight">100 г</div></div>
+<div class="item"><div class="line"><span class="name">Шашлык из сладкого перца</span><span class="price">65 ₽</span></div><div class="weight">100 г</div></div>
+<div class="item"><div class="line"><span class="name">Шашлык из баклажанов</span><span class="price">42 ₽</span></div><div class="weight">100 г</div></div>
+<div class="item"><div class="line"><span class="name">Люля из картофеля</span><span class="price">40 ₽</span></div><div class="weight">100 г</div></div>
+<div class="item"><div class="line"><span class="name">Грибы на мангале</span><span class="price">50 ₽</span></div><div class="weight">100 г</div></div>
+</section>
+
+<section id="sauce">
+<h2>Соусы</h2>
+<div class="item"><div class="line"><span class="name">Соус чесночный</span><span class="price">55 ₽</span></div><div class="weight">100 г</div></div>
+<div class="item"><div class="line"><span class="name">Соус красный острый</span><span class="price">75 ₽</span></div><div class="weight">100 г</div><div class="desc">Томатная паста, чеснок, специи, зелень</div></div>
+<div class="item"><div class="line"><span class="name">Майонез</span><span class="price">70 ₽</span></div><div class="weight">100 г</div></div>
+<div class="item"><div class="line"><span class="name">Сметана</span><span class="price">70 ₽</span></div><div class="weight">100 г</div></div>
+</section>
+
+</main>
+
+<footer>
+<strong>Café-bar «APSHERON»</strong>
+<p>Спасибо, что выбрали нас!</p>
+</footer>
+
+</body>
+</html>
