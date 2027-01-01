@@ -1,1 +1,61 @@
-
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ресторан Апшерон</title>
+<style>
+body{margin:0;font-family:Arial;background:#fff8ee;color:#392719}
+header{background:#302014;color:gold;padding:20px;text-align:center}
+h1{font-family:Georgia;font-size:36px}
+nav a{color:white;text-decoration:none;margin:10px}
+.hero{background:url('food.jpg') center/cover;min-height:320px;display:flex;align-items:center;justify-content:center;text-align:center;color:white}
+.hero div{background:#302014bb;padding:25px;border-radius:20px}
+button{background:#e8b65b;border:0;padding:14px 25px;border-radius:25px;font-size:18px}
+section{padding:25px;text-align:center}
+.card{background:white;border-radius:18px;overflow:hidden;margin:20px auto;max-width:400px;box-shadow:0 3px 12px #0002}
+.card img{width:100%;height:220px;object-fit:cover}
+footer{background:#302014;color:gold;text-align:center;padding:25px}
+</style>
+</head>
+<body>
+<header>
+<h1>АПШЕРОН</h1>
+<nav>
+<a href="#home">Главная</a>
+<a href="#menu">Меню</a>
+<a href="#about">О нас</a>
+</nav>
+</header>
+<div class="hero" id="home">
+<div>
+<h1>Ресторан Апшерон</h1>
+<p>Вкус традиций в каждом блюде!</p>
+<a href="#menu"><button>Наше меню</button></a>
+</div>
+</div>
+<section id="menu">
+<h2>Наши блюда</h2>
+<div class="card">
+<img src="shashlik.jpg">
+<h2>Шашлык</h2>
+<p>Ароматный шашлык на мангале</p>
+</div>
+<div class="card">
+<img src="pizza.jpg">
+<h2>Пицца</h2>
+<p>Горячая пицца с сыром</p>
+</div>
+<div class="card">
+<img src="khachapuri.jpg">
+<h2>Хачапури</h2>
+<p>Круглое хачапури с сыром</p>
+</div>
+</section>
+<section id="about">
+<h2>О ресторане</h2>
+<p>Добро пожаловать в Апшерон!</p>
+</section>
+<footer>Ресторан «Апшерон»</footer>
+</body>
+</html>
